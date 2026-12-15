@@ -33,11 +33,6 @@ The list above describes my original goals. It is not a claim that every item ha
 
 This document covers **dev2.1-vpn**, including the WireGuard updates for profile selection, LMS hostnames, and custom HTTP ports.
 
-- [Download firmware](hiby_r1-squeezelite-dev2.1-vpn-LMS-voreingestellt/hiby_r1-squeezelite-dev2.1-vpn.zip)
-- [Download source code](hiby_r1-squeezelite-dev2.1-vpn-LMS-voreingestellt/hiby_r1-squeezelite-dev2.1-vpn-Quellcode.tar.gz)
-- [Build and test report](hiby_r1-squeezelite-dev2.1-vpn-LMS-voreingestellt/hiby_r1-squeezelite-dev2.1-vpn-BUILD-REPORT.json)
-
-- [Checksums](hiby_r1-squeezelite-dev2.1-vpn-LMS-voreingestellt/SHA256SUMS)
 
 ## Features
 
