@@ -34,13 +34,18 @@ The interface supports **English, German, Czech, Russian, Ukrainian, Simplified 
 By default, it follows the language selected on the R1. Choose a separate language under **Streaming → Squeezelite → Language**, or select **Automatic** to follow the device again. LMS menu text and music metadata remain supplied by the server.
 
 
-## Latest release — dev2.7
+## Latest release — dev2.8
 
-**`hiby_r1-squeezelite-dev2.7` — HiBy R1 only.**
+**`hiby_r1-squeezelite-dev2.8` — HiBy R1 only.**
 
-- [Firmware ZIP](/hiby_r1-squeezelite-dev2.7.zip)
+- [Firmware ZIP](hiby_r1-squeezelite-dev2.8.zip)
 
-### New in dev2.7
+### New in dev2.8
+
+- Enlarged the LMS address field to a minimum height of **76 pixels**, with a **32-pixel font**.
+- Retains the other functions of the cleaned dev2.7.
+
+### Retained from dev2.7
 
 - **macOS Music artwork:** PNG covers are now accepted alongside JPEG covers.
 - **Sender identification:** the status reads **Connected from** followed by the sender hostname, or its IP address when no hostname is available. Name lookup runs in the background.
@@ -52,6 +57,7 @@ By default, it follows the language selected on the R1. Choose a separate langua
 
 | Version | Changes |
 | --- | --- |
+| **dev2.8** | Enlarged the LMS address field (32-pixel font, 76-pixel minimum height). |
 | **dev2.7** | Added macOS Music PNG covers, **Connected from** with hostname/IP fallback, and stable device-specific AirPlay receiver names. Confirmed iPhone audio with the installed update. |
 | **dev2.6** | Corrected the AirPlay play/pause icon and elapsed-time clock using the iPhone playback-state messages. |
 | **dev2.5** | Added AirPlay previous, play/pause and next controls, including system-assigned physical transport actions. |
@@ -93,14 +99,14 @@ You need a **HiBy R1**, a microSD card, and the firmware ZIP linked above. Charg
 
 ### Install the update
 
-1. Download and extract **`hiby_r1-squeezelite-dev2.7.zip`**.
+1. Download and extract **`hiby_r1-squeezelite-dev2.8.zip`**.
 2. Locate the included **`r1.upt`** file.
 3. Copy `r1.upt` to the **root directory** of the microSD card, not into a folder.
 4. Keep the filename exactly **`r1.upt`**. The ZIP package name and the update filename are different.
 5. Insert the card into the R1.
 6. Open **Settings → System → Firmware update → Update from SD card**. Menu labels may vary with the installed version and language.
 7. Confirm the update and wait for installation and the restart to finish. Do not remove the card or interrupt power during the update.
-8. Check the firmware information: it should show **`hiby_r1-squeezelite-dev2.7`**.
+8. Check the firmware information: it should show **`hiby_r1-squeezelite-dev2.8`**.
 
 ### First Squeezelite setup
 
@@ -150,7 +156,7 @@ To disconnect, stop Squeezelite first and then select **Disconnect VPN**. The pr
 
 Open the service in **Streaming**. These integrations run directly on the R1; they do not require LMS or a switch to the separate original-player mode.
 
-Compatible app credentials must be supplied privately. You also need your own service account and subscription. Follow [Private service setup](hiby_r1-squeezelite-dev2.7/PRIVATE-PROVIDERS-EN.md). Personal app credentials, account sessions and VPN profiles are excluded from public downloads.
+Compatible app credentials must be supplied privately. You also need your own service account and subscription. Follow [Private service setup (PRIVATE-PROVIDERS-EN.md inside the firmware ZIP)](hiby_r1-squeezelite-dev2.8.zip). Personal app credentials, account sessions and VPN profiles are excluded from public downloads.
 
 Earlier tests verified TIDAL app authorisation up to the pending-user-authorisation stage and a Qobuz catalog response. These checks do **not** establish complete TIDAL/Qobuz audio playback.
 
@@ -167,8 +173,6 @@ The page displays artwork, title, artist, album, elapsed/total time and format i
 The **≈ bitrate** is the measured AirPlay transport rate, not the bitrate or resolution of the original Apple Music file. The **Connected from** line prefers a reverse-DNS hostname and falls back to the sender IP.
 
 The old generic receiver entry may remain cached on a sender. The new device-specific name avoids reusing that entry; it does not clear or repair the iPhone's internal AirPlay cache. When AirPlay is switched off, the receiver process exits and its network service is withdrawn. A cached row on the iPhone alone does not mean the R1 is still listening.
-
-[Latest iPhone screenshot](hiby_r1-squeezelite-dev2.7/AirPlay-iPhone.png) · [macOS screenshot](hiby_r1-squeezelite-dev2.7/AirPlay-macOS.png)
 
 ## Tests and current limits
 
