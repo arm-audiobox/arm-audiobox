@@ -53,7 +53,7 @@ By default, it follows the language selected on the R1. Choose a separate langua
 | Version | Changes |
 | --- | --- |
 | **dev2.7** | Added macOS Music PNG covers, **Connected from** with hostname/IP fallback, and stable device-specific AirPlay receiver names. Confirmed iPhone audio with the installed update. |
-| **dev2.6** | Removed Tailscale from the interface and firmware while retaining WireGuard. Corrected the AirPlay play/pause icon and elapsed-time clock using the iPhone playback-state messages. |
+| **dev2.6** | Corrected the AirPlay play/pause icon and elapsed-time clock using the iPhone playback-state messages. |
 | **dev2.5** | Added AirPlay previous, play/pause and next controls, including system-assigned physical transport actions. |
 | **dev2.4** | Added AirPlay covers, title/artist/album, elapsed and total time, optional album track position, audio-format information and measured AirPlay transport bitrate. |
 | **dev2.3** | Moved Squeezelite and its settings from **Wireless** to **Streaming**. |
