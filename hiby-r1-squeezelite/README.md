@@ -38,7 +38,7 @@ By default, it follows the language selected on the R1. Choose a separate langua
 
 **`hiby_r1-squeezelite-dev2.7` — HiBy R1 only.**
 
-- [Firmware ZIP](hiby_r1-squeezelite-dev2.7/hiby_r1-squeezelite-dev2.7.zip)
+- [Firmware ZIP](/hiby_r1-squeezelite-dev2.7.zip)
 
 ### New in dev2.7
 
