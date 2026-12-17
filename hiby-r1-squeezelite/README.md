@@ -34,11 +34,15 @@ The interface supports **English, German, Czech, Russian, Ukrainian, Simplified 
 By default, it follows the language selected on the R1. Choose a separate language under **Streaming → Squeezelite → Language**, or select **Automatic** to follow the device again. LMS menu text and music metadata remain supplied by the server.
 
 
-## Latest release — dev2.8
+## Latest release — dev2.8-coverfix
 
-**`hiby_r1-squeezelite-dev2.8` — HiBy R1 only.**
+**`hiby_r1-squeezelite-dev2.8-coverfix.zip` — HiBy R1 only.**
 
-- [Firmware ZIP](hiby_r1-squeezelite-dev2.8.zip)
+- [Firmware ZIP](hiby_r1-squeezelite-dev2.8-coverfix.zip)
+
+### New in dev2.8-coverfix
+
+- Dashboard Coverfix
 
 ### New in dev2.8
 
