@@ -61,6 +61,7 @@ By default, it follows the language selected on the R1. Choose a separate langua
 
 | Version | Changes |
 | --- | --- |
+| **dev2.8-coverfix** | Dashboard Coverfix. |
 | **dev2.8** | Enlarged the LMS address field (32-pixel font, 76-pixel minimum height). |
 | **dev2.7** | Added macOS Music PNG covers, **Connected from** with hostname/IP fallback, and stable device-specific AirPlay receiver names. Confirmed iPhone audio with the installed update. |
 | **dev2.6** | Corrected the AirPlay play/pause icon and elapsed-time clock using the iPhone playback-state messages. |
